@@ -3,7 +3,7 @@
   "short_name": "화투 Royal",
   "lang": "ko",
   "id": "./",
-  "start_url": "./launch.html?v=1.5.1",
+  "start_url": "./launch.html?v=1.5.2",
   "scope": "./",
   "display": "standalone",
   "background_color": "#123c2e",
